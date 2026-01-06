@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "487953056444",
+    "firebase_url": "https://alaura-spa-default-rtdb.firebaseio.com",
+    "project_id": "alaura-spa",
+    "storage_bucket": "alaura-spa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:487953056444:android:fc5bd4469befa38e7c86b9",
+        "android_client_info": {
+          "package_name": "alauraspa.ezs"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDQP010m0hEfhhGrMC2lmM6fBwDE4vauu0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
